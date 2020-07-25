@@ -13,3 +13,9 @@
 6. Modal
 
 7. Collapse: muito útil se bem utilizado.
+
+## Tópicos a estudar
+
+* mr-auto e ml-auto: alinhamentos
+
+* Fazer um dropdown com o efeito mouseouver: https://www.tutorialrepublic.com/codelab.php?topic=faq&file=make-bootstrap-dropdown-menu-on-hover
