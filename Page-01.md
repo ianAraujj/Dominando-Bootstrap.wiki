@@ -19,3 +19,7 @@
 * mr-auto e ml-auto: alinhamentos
 
 * Fazer um dropdown com o efeito mouseouver: https://www.tutorialrepublic.com/codelab.php?topic=faq&file=make-bootstrap-dropdown-menu-on-hover
+
+* Estudar classes de display, alguns elementos são exibidos ou escondidos de acordo com o tamanho da tela
+
+* Estudar os tipos de posições: absoluta, estática, relativa e etc
