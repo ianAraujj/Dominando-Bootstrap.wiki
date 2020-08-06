@@ -1,4 +1,4 @@
-## Componentes Principais:
+## Componentes Principais do BootStrap:
 
 1. NavBar
 
@@ -16,10 +16,16 @@
 
 ## Tópicos a estudar
 
-* mr-auto e ml-auto: alinhamentos
-
-* Fazer um dropdown com o efeito mouseouver: https://www.tutorialrepublic.com/codelab.php?topic=faq&file=make-bootstrap-dropdown-menu-on-hover
+* Alinhamentos no Bootstrap: mr-auto e ml-auto
 
 * Estudar classes de display, alguns elementos são exibidos ou escondidos de acordo com o tamanho da tela
 
 * Estudar os tipos de posições: absoluta, estática, relativa e etc
+
+* Dropdown com o efeito mouseouver: https://www.tutorialrepublic.com/codelab.php?topic=faq&file=make-bootstrap-dropdown-menu-on-hover
+
+## DJANGO:
+
+* O django.contrib.messages é bem interessante. É melhor do que usar "ok=TRUE"
+
+* Vc pode criar suas próprias templates tags. Tags que já estão disponíveis: 'static'.
